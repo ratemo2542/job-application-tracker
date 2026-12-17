@@ -1,9 +1,6 @@
 version: 2
 updates:
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "weekly"
+  # The CLI uses the Python standard library only, so there is no pip manifest.
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
